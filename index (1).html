@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Untuk Despi — 2 Desember 2026</title>
+  <!-- 4 KOMBINASI GOOGLE FONTS: Script Sambung, Serif Elegan, Tulisan Tangan, & Sans-Serif Bersih -->
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Sacramento&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue-bg: #e0f2fe;
+      --blue-soft: #bae6fd;
+      --blue-main: #38bdf8;
+      --blue-deep: #0284c7;
+      --yellow-cute: #fef08a;
+      --pink-cute: #fbcfe8;
+      --paper-cream: #fffdf9;
+      --text-dark: #1e293b;
+      --text-muted: #475569;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--blue-bg);
+      background-image: 
+        linear-gradient(to right, rgba(56, 189, 248, 0.16) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(56, 189, 248, 0.16) 1px, transparent 1px);
+      background-size: 24px 24px;
+      color: var(--text-dark);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    /* ================= VARIASI TIPOGRAFI / FONT ================= */
+    .font-script {
+      font-family: 'Sacramento', cursive;
+      font-weight: 400;
+      letter-spacing: 0.5px;
+    }
+
+    .font-serif-italic {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 600;
+    }
+
+    .font-serif-bold {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+    }
+
+    .handwriting {
+      font-family: 'Caveat', cursive;
+    }
+
+    .hl-blue {
+      background: linear-gradient(180deg, transparent 55%, rgba(186, 230, 253, 0.85) 55%);
+      padding: 0 4px;
+      font-weight: 700;
+      color: var(--blue-deep);
+    }
+
+    .hl-yellow {
+      background: linear-gradient(180deg, transparent 55%, rgba(254, 240, 138, 0.95) 55%);
+      padding: 0 4px;
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    /* ================= LAYAR HITUNG MUNDUR ================= */
+    #lock-screen {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 24px;
+      text-align: center;
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    .journal-lock-card {
+      background: var(--paper-cream);
+      padding: 38px 28px;
+      border-radius: 24px;
+      max-width: 480px;
+      width: 100%;
+      box-shadow: 0 15px 35px rgba(2, 132, 199, 0.12);
+      border: 2px dashed var(--blue-main);
+      position: relative;
+    }
+
+    .washi-tape {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 130px;
+      height: 28px;
+      background: rgba(186, 230, 253, 0.88);
+      border-left: 2px dotted rgba(2, 132, 199, 0.35);
+      border-right: 2px dotted rgba(2, 132, 199, 0.35);
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .pill-date {
+      display: inline-block;
+      background: var(--yellow-cute);
+      color: #854d0e;
+      font-weight: 700;
+      font-size: 0.78rem;
+      letter-spacing: 0.5px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .journal-lock-card h1 {
+      font-family: 'Sacramento', cursive;
+      font-size: 3.1rem;
+      color: var(--blue-deep);
+      line-height: 1.1;
+      margin-bottom: 10px;
+    }
+
+    .journal-lock-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+
+    .countdown-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+    }
+
+    .time-box {
+      background: #f0f9ff;
+      border: 1.5px solid var(--blue-soft);
+      border-radius: 16px;
+      padding: 12px 6px;
+    }
+
+    .time-box span {
+      display: block;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--blue-deep);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .time-box small {
+      font-size: 0.7rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    /* ================= TOMBOL MUSIK MELAYANG ================= */
+    #music-btn {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      z-index: 999;
+      background: var(--paper-cream);
+      border: 2px solid var(--blue-main);
+      color: var(--blue-deep);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      gap: 6px;
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.15);
+      transition: transform 0.2s ease;
+    }
+
+    #music-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* ================= HALAMAN JURNAL UTAMA ================= */
+    .journal-wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 48px 18px 80px;
+    }
+
+    .paper-sheet {
+      background: var(--paper-cream);
+      padding: 38px 26px;
+      position: relative;
+      box-shadow: 0 12px 30px rgba(2, 132, 199, 0.1);
+      border-radius: 6px;
+      margin-bottom: 24px;
+      background-image: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        #e0f2fe 32px
+      );
+    }
+
+    .paper-sheet::before {
+      content: "";
+      position: absolute;
+      top: -10px;
+      left: 0;
+      width: 100%;
+      height: 12px;
+      background: radial-gradient(circle at 10px 12px, var(--paper-cream) 10px, transparent 11px);
+      background-size: 20px 12px;
+    }
+
+    .paper-sheet::after {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+      width: 100%;
+      height: 12px;
+      background: radial-gradient(circle at 10px 0px, var(--paper-cream) 10px, transparent 11px);
+      background-size: 20px 12px;
+    }
+
+    .story-page {
+      display: none;
+      opacity: 0;
+      transform: translateY(20px) scale(0.98);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), 
+                  transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .story-page.active {
+      display: block;
+    }
+
+    .story-page.visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .page-tag {
+      display: inline-block;
+      background: var(--blue-soft);
+      color: var(--blue-deep);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    /* Variasi Judul Tiap Halaman */
+    .page-title-script {
+      font-family: 'Sacramento', cursive;
+      font-size: 3.2rem;
+      color: var(--blue-deep);
+      line-height: 1.05;
+      margin-bottom: 16px;
+    }
+
+    .page-title-serif {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 2rem;
+      color: var(--blue-deep);
+      line-height: 1.25;
+      margin-bottom: 18px;
+    }
+
+    .page-title-hand {
+      font-family: 'Caveat', cursive;
+      font-weight: 700;
+      font-size: 2.65rem;
+      color: var(--blue-deep);
+      line-height: 1.15;
+      margin-bottom: 18px;
+    }
+
+    .story-text {
+      font-size: 0.98rem;
+      line-height: 32px;
+      color: var(--text-dark);
+      margin-bottom: 18px;
+    }
+
+    .quote-banner {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.12rem;
+      color: var(--blue-deep);
+      text-align: center;
+      padding: 14px 18px;
+      margin: 18px 0;
+      border-top: 1.5px dashed var(--blue-main);
+      border-bottom: 1.5px dashed var(--blue-main);
+      background: rgba(240, 249, 255, 0.7);
+      line-height: 1.6;
+    }
+
+    /* ================= GRID & POLAROID ================= */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin: 26px 0;
+      align-items: start;
+    }
+
+    .polaroid {
+      background: #ffffff;
+      padding: 10px 10px 22px;
+      border-radius: 8px;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.1);
+      border: 1px solid #f1f5f9;
+      position: relative;
+      transition: transform 0.3s ease, z-index 0.3s ease;
+    }
+
+    .polaroid.single {
+      max-width: 280px;
+      margin: 22px auto;
+      transform: rotate(-1.8deg);
+    }
+
+    .photo-grid .polaroid:nth-child(odd) {
+      transform: rotate(-2.2deg);
+    }
+
+    .photo-grid .polaroid:nth-child(even) {
+      transform: rotate(2.2deg);
+      margin-top: 10px;
+    }
+
+    .polaroid:hover {
+      transform: rotate(0deg) scale(1.03) !important;
+      z-index: 10;
+    }
+
+    .polaroid::before {
+      content: "";
+      position: absolute;
+      top: -9px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 64px;
+      height: 18px;
+      background: rgba(186, 230, 253, 0.8);
+      border-radius: 2px;
+    }
+
+    .polaroid img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+
+    .polaroid-caption {
+      font-family: 'Caveat', cursive;
+      font-weight: 700;
+      font-size: 1.32rem;
+      text-align: center;
+      color: var(--text-muted);
+      margin-top: 8px;
+      line-height: 1.1;
+    }
+
+    /* ================= KARTU KENANGAN BERDUA + NARASI (HALAMAN 5) ================= */
+    .couple-memory-card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 16px;
+      margin: 26px 0;
+      box-shadow: 0 10px 25px rgba(2, 132, 199, 0.1);
+      border: 1.5px solid var(--blue-soft);
+      position: relative;
+    }
+
+    .couple-memory-card:nth-child(odd) {
+      transform: rotate(-0.8deg);
+    }
+
+    .couple-memory-card:nth-child(even) {
+      transform: rotate(0.8deg);
+    }
+
+    .couple-memory-card img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      margin-bottom: 14px;
+    }
+
+    .couple-memory-card.photostrip img {
+      object-fit: contain;
+      background: #111;
+      max-height: 520px;
+    }
+
+    .memory-narration {
+      background: #f0f9ff;
+      padding: 15px 18px;
+      border-radius: 12px;
+      border-left: 4px solid var(--blue-main);
+    }
+
+    .memory-narration .mem-title {
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-weight: 700;
+      font-size: 1.25rem;
+      color: var(--blue-deep);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    .memory-narration p {
+      font-size: 0.93rem;
+      line-height: 1.65;
+      color: var(--text-dark);
+    }
+
+    /* Sticky Note Kuning/Pink */
+    .sticky-note {
+      background: var(--yellow-cute);
+      padding: 18px 20px;
+      border-radius: 4px 18px 4px 18px;
+      box-shadow: 3px 5px 12px rgba(0,0,0,0.06);
+      margin: 22px 0;
+      transform: rotate(0.8deg);
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: #713f12;
+    }
+
+    .sticky-note.pink {
+      background: var(--pink-cute);
+      color: #831843;
+      transform: rotate(-0.8deg);
+    }
+
+    /* ================= KARTU LINK GOOGLE DRIVE VIDEO (HALAMAN 6) ================= */
+    .drive-gift-card {
+      background: linear-gradient(145deg, #f0f9ff, #e0f2fe);
+      border: 2px dashed var(--blue-main);
+      border-radius: 20px;
+      padding: 28px 22px;
+      text-align: center;
+      margin: 24px 0;
+      box-shadow: 0 10px 25px rgba(2, 132, 199, 0.1);
+    }
+
+    .drive-icon-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border-radius: 50%;
+      font-size: 2rem;
+      margin-bottom: 14px;
+      box-shadow: 0 6px 16px rgba(2, 132, 199, 0.15);
+    }
+
+    .drive-gift-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-style: italic;
+      font-size: 1.35rem;
+      color: var(--blue-deep);
+      margin-bottom: 8px;
+    }
+
+    .drive-gift-desc {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .btn-drive {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      background: linear-gradient(135deg, #0284c7, #0369a1);
+      color: #ffffff;
+      text-decoration: none;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1rem;
+      font-weight: 700;
+      padding: 16px 24px;
+      border-radius: 16px;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.3);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-drive:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(2, 132, 199, 0.4);
+    }
+
+    .drive-raw-link {
+      display: block;
+      margin-top: 14px;
+      font-size: 0.78rem;
+      color: var(--blue-deep);
+      word-break: break-all;
+      text-decoration: underline;
+    }
+
+    /* Tombol Navigasi Antar Halaman */
+    .btn-next {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      background: linear-gradient(135deg, #38bdf8, #0284c7);
+      color: #ffffff;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 0.98rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      padding: 15px 24px;
+      border: none;
+      border-radius: 16px;
+      cursor: pointer;
+      margin-top: 14px;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .btn-next:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px rgba(2, 132, 199, 0.35);
+    }
+
+    .welcome-cover {
+      text-align: center;
+      padding: 42px 24px;
+    }
+
+    @media (max-width: 440px) {
+      .photo-grid { gap: 12px; }
+      .polaroid { padding: 8px 8px 18px; }
+      .polaroid-caption { font-size: 1.15rem; }
+      .page-title-script { font-size: 2.75rem; }
+      .page-title-serif { font-size: 1.75rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- AUDIO BACKSOUND (LOOP TERUS-MENERUS) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="musik.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- TOMBOL KONTROL MUSIK -->
+  <button id="music-btn" onclick="toggleMusic()">🎵 Musik: ON</button>
+
+  <!-- 1. LAYAR HITUNG MUNDUR -->
+  <div id="lock-screen">
+    <div class="journal-lock-card">
+      <div class="washi-tape"></div>
+      <span class="pill-date">📅 2 DESEMBER 2026 • 00.00 WITA</span>
+      <h1>Sebentar Lagi yaa, Despi...</h1>
+      <p>Ada <span class="font-serif-italic">lembar jurnal kecil</span> yang <strong>Jaki</strong> susun khusus buat hari spesialmu. Baru boleh dibuka tepat saat hari berganti ya! 💙</p>
+      
+      <div class="countdown-grid">
+        <div class="time-box"><span id="cd-days">00</span><small>Hari</small></div>
+        <div class="time-box"><span id="cd-hours">00</span><small>Jam</small></div>
+        <div class="time-box"><span id="cd-minutes">00</span><small>Menit</small></div>
+        <div class="time-box"><span id="cd-seconds">00</span><small>Detik</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. WADAH HALAMAN UTAMA -->
+  <div id="main-app" style="display: none;"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script>
+    // TARGET WAKTU: 2 Desember 2026 pukul 00:00:00 WITA (+08:00)
+    const TARGET_TIME = new Date("2026-12-02T00:00:00+08:00").getTime();
+
+    const JOURNAL_CONTENT = `
+      <div class="journal-wrapper">
+
+        <!-- COVER PEMBUKA -->
+        <div id="page-0" class="story-page active visible">
+          <div class="paper-sheet welcome-cover">
+            <div class="washi-tape"></div>
+            <span class="page-tag">✨ 2 Desember 2026 • 00.00</span>
+            <h1 class="page-title-script" style="font-size: 3.8rem;">Hai, Sayang! 💙</h1>
+            <p class="story-text" style="text-align: center;">
+              Akhirnya waktunya tiba. Pasang <em>earphone</em> atau nyalain volume HP kamu dulu ya sebelum buka <span class="hl-blue">lembar pertama</span> dari <strong>Jaki</strong>!
+            </p>
+            <button class="btn-next" onclick="startJournal()">
+              Buka Jurnal & Putar Musik 🎶
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 1: UCAPAN SPESIAL -->
+        <div id="page-1" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape"></div>
+            <span class="page-tag">Lembar 01 • Ucapan Spesial</span>
+            <h2 class="page-title-script">Selamat Ulang Tahun, Sayang 🎂💙</h2>
+            
+            <div class="polaroid single">
+              <img src="foto/184523c6-80e4-45c0-97ae-dc722ee94a25.jpg" alt="Despi">
+              <div class="polaroid-caption">Senyum favoritnya Jaki 💙✨</div>
+            </div>
+
+            <div class="quote-banner">
+              "Terima kasih sudah lahir, tumbuh jadi pribadi yang luar biasa baik, dan memilih tetap ada di samping Jaki."
+            </div>
+
+            <p class="story-text">
+              Nggak kerasa waktu jalan cepet banget sampai kita ada di titik ini. Lewat lembar kecil yang <strong>Jaki</strong> susun pelan-pelan ini, Jaki cuma mau bilang <span class="hl-blue">terima kasih banyak</span> untuk setiap tawa dan kehadiranmu sampai hari ini.
+            </p>
+            <p class="story-text">
+              Semoga semua hal baik yang selama ini <strong>Despi</strong> usahakan pelan-pelan menemukan jalannya menuju <em>sayang</em>.
+            </p>
+
+            <button class="btn-next" onclick="goToPage(2)">
+              Lanjut ke Cerita Awal Kita ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 2: CERITA AWAL KETEMU -->
+        <div id="page-2" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape" style="background: rgba(254, 240, 138, 0.9);"></div>
+            <span class="page-tag">Lembar 02 • Awal Cerita</span>
+            <h2 class="page-title-serif">Ingat Waktu Pertama Ketemu? 🕰️</h2>
+
+            <p class="story-text">
+              Kalau diingat-ingat lagi, awal ketemu kita tuh rasanya <span class="hl-yellow">random banget</span>. Pertama kali ketemu di <strong>Gedung Serba Guna UWGM</strong> pas sama-sama jadi peserta seminar. Lucunya, setelah kegiatan selesai, Jaki malah sempat-sempatnya mau comblangin Despi sama temen Jaki sendiri—<em>kocak banget kalau diingat sekarang</em>.
+            </p>
+
+            <div class="photo-grid">
+              <div class="polaroid">
+                <img src="foto/IMG_1417.jpg" alt="Despi Ceria">
+                <div class="polaroid-caption">Manisnya nggak pernah luntur 🌤️</div>
+              </div>
+              <div class="polaroid">
+                <img src="foto/IMG_1436.jpg" alt="Despi Gemas">
+                <div class="polaroid-caption">Selalu bikin Jaki gemas 😂💙</div>
+              </div>
+            </div>
+
+            <p class="story-text">
+              Setelah itu kita beberapa kali papasan dan ngobrol tipis-tipis, sampai tibalah momen <strong>famgath PIK-R ke Pantai Indah Kurma Badak</strong> selama dua hari semalam. Jam 6 pagi yang sejuk di jalan menuju gerbang kampus, Jaki lihat cewek duduk sendirian nungguin anak-anak lain—dan ternyata itu <strong>Despi</strong>. Niatnya mau sok <em>gentle</em> bukain gerbang sendiri, eh gerbangnya malah nyangkut dan ujung-ujungnya malah Despi yang bantu bukain.
+            </p>
+
+            <div class="sticky-note">
+              <strong class="font-serif-bold" style="font-size: 1.05rem;">📌 Obrolan Paling Random:</strong><br>
+              Abis itu tiba-tiba Jaki nanya soal <em>"PEMI"</em>, padahal ujung-ujungnya cuma mau <strong>minta hotspot!</strong> Sebelum berangkat ke pantai, kita sempat singgah di Indomaret beli persediaan sekaligus ngelurusin pinggang.
+            </div>
+
+            <p class="story-text">
+              Sesampainya di pantai, kebetulan Jaki bertugas bagian dokumentasi kegiatan. Berkali-kali Jaki coba deketin, kayaknya Despi nggak sadar deh kalau di kamera Jaki waktu itu <span class="hl-blue">cukup banyak foto-foto Despi</span> yang diam-diam keambil, <em>haha</em>.
+            </p>
+
+            <p class="story-text">
+              Sorenya habis main air, Jaki lihat Despi duduk sendirian di atas pasir pantai. Jaki samperin dan ajak ngobrol dari hal-hal yang masuk akal sampai topik paling random soal cerita dewa-dewa (<em>storytelling</em>) sampai nggak kerasa hari udah gelap. Malamnya habis makan, Jaki lihat Despi duduk sendiri lagi di pasir—kali ini Jaki bawain <strong>secangkir kopi buat kita minum segelas berdua</strong> sambil lanjut ngobrolin banyak hal sampai capek dan istirahat.
+            </p>
+
+            <p class="story-text">
+              Besok paginya waktu perjalanan pulang di atas kapal penyeberangan menuju pelabuhan, Jaki beranikan diri duduk di sebelah Despi. Dari situ ceritanya terus berlanjut lewat chat—berawal dari <em>modus Jaki minta foto pantai dan langit hari itu</em>. Kita terus chattan, ketemu, makin dekat, sampai akhirnya tanggal <span class="hl-yellow">20 Mei 2026</span> Jaki memberanikan diri nembak sayang di <strong>Sudut Pandang</strong>. Dan karena kita sama-sama pengen tanggal cantik, kita sepakat meresmikan tanggal kita di <span class="hl-blue">02 • 06 • 2026</span>.
+            </p>
+
+            <button class="btn-next" onclick="goToPage(3)">
+              Baca Kesan & Pesan Jaki ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 3: KESAN DAN PESAN SELAMA BARENG -->
+        <div id="page-3" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape" style="background: rgba(251, 207, 232, 0.9);"></div>
+            <span class="page-tag">Lembar 03 • Kesan & Pesan</span>
+            <h2 class="page-title-hand">Selama Kita Bareng... 💌</h2>
+
+            <p class="story-text">
+              <strong class="font-serif-bold" style="color: var(--blue-deep); font-size: 1.05rem;">Kesanku:</strong> Banyak banget susah senang, tangis, dan tawa yang udah kita lewatin bareng sejak hari itu. Bareng Despi bikin Jaki sadar gimana rasanya punya <span class="hl-blue">partner cerita yang selalu ada</span>, dan gimana kehadiranmu pelan-pelan jadi bagian paling penting di hari-hari Jaki.
+            </p>
+
+            <div class="polaroid single" style="transform: rotate(1.8deg);">
+              <img src="foto/IMG_6756.jpg" alt="Despi Melukis">
+              <div class="polaroid-caption">Karya cantik dari orang yang cantik 🎨💙</div>
+            </div>
+
+            <div class="sticky-note pink">
+              <strong class="font-serif-bold" style="font-size: 1.08rem;">🌷 Pesan & Permintaan Maaf Jaki:</strong><br>
+              Jaki sadar, selama bareng Jaki pasti ada banyak momen di mana Despi ngerasa kecewa, sedih, nangis, bahkan gelisah. Di hari ulang tahun sayang hari ini, dengan segala kerendahan hati <strong>Jaki minta tolong maafin semua salah Jaki ya, sayang</strong>. <em>Jaki butuh sayang, dan Jaki cinta banget sama sayang.</em> Di balik semua kecewa yang pernah sayang rasain, nanti lihat juga ya perjuangan Jaki buat <span class="font-serif-italic">jadiin sayang ratunya Jaki</span> dan memperlakukan sayang selayak-layaknya.
+            </div>
+
+            <button class="btn-next" onclick="goToPage(4)">
+              Lihat Harapan Jaki ➔
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 4: HARAPAN -->
+        <div id="page-4" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape"></div>
+            <span class="page-tag">Lembar 04 • Harapan</span>
+            <h2 class="page-title-serif">Hal-Hal Baik yang Jaki Semogakan 🌈</h2>
+
+            <p class="story-text">
+              Jaki nggak muluk-muluk, sayang. Jaki cuma berharap <strong>Despi selalu dikasih sehat</strong>, pikirannya selalu tenang, dan setiap langkah serta impianmu dimudahkan ke mana pun tujuanmu nanti.
+            </p>
+
+            <div class="photo-grid">
+              <div class="polaroid">
+                <img src="foto/BWI_7452.jpg" alt="Despi Merah Putih">
+                <div class="polaroid-caption">Bersinar terus ya sayang ✨</div>
+              </div>
+              <div class="polaroid">
+                <img src="foto/IMG_3862.jpg" alt="Despi Busana Adat">
+                <div class="polaroid-caption">Kebanggaannya Jaki 👑💙</div>
+              </div>
+            </div>
+
+            <p class="story-text">
+              Kalaupun ke depannya ada hari-hari yang terasa berat atau nggak sesuai rencana, Jaki harap kita tetap milih buat <span class="hl-blue">duduk bareng, ngobrol pelan-pelan</span>, dan nyelesain semuanya sama-sama—<em>bukan saling menjauh</em>.
+            </p>
+
+            <button class="btn-next" onclick="goToPage(5)">
+              Lihat Lembar Kenangan Kita Berdua 📸
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 5: GALERI FOTO BERDUA + NARASI -->
+        <div id="page-5" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape" style="background: rgba(186, 230, 253, 0.95);"></div>
+            <span class="page-tag">Lembar 05 • Kita Berdua</span>
+            <h2 class="page-title-script" style="font-size: 3.1rem;">Potongan Momen Kita Berdua 💑💙</h2>
+
+            <p class="story-text">
+              Setiap kali lihat foto-foto kita berdua di bawah ini, Jaki selalu bersyukur karena semesta mempertemukan Jaki sama orang yang selalu bisa bikin hari-hari terasa <span class="hl-yellow">hangat dan penuh tawa</span>.
+            </p>
+
+            <!-- FOTO BERDUA 1 -->
+            <div class="couple-memory-card">
+              <img src="foto/IMG_0780.jpg" alt="Kita Berdua 1">
+              <div class="memory-narration">
+                <span class="mem-title">📍 Pose Andalan Kita</span>
+                <p>Salah satu momen favorit Jaki—nggak perlu tempat yang mewah, cukup <strong>duduk sebelahan sama sayang</strong> dan ketawa bareng kayak gini aja rasanya udah <em>cukup banget</em>.</p>
+              </div>
+            </div>
+
+            <!-- FOTO BERDUA 2 (PHOTOSTRIP) -->
+            <div class="couple-memory-card photostrip">
+              <img src="foto/IMG_0788.jpg" alt="Photobooth Solace">
+              <div class="memory-narration">
+                <span class="mem-title">🎞️ 04 Juni 2026 • Solace</span>
+                <p>Dua hari setelah tanggal jadian resmi kita. Dari pose senyum manis sampai ekspresi paling gemas, semuanya terekam rapi di <span class="hl-blue">lembar kecil ini</span>.</p>
+              </div>
+            </div>
+
+            <!-- FOTO BERDUA 3 -->
+            <div class="couple-memory-card">
+              <img src="foto/IMG_0906.jpg" alt="Kita Berdua Seru">
+              <div class="memory-narration">
+                <span class="mem-title">👊 Tim Paling Kompak</span>
+                <p>Bareng sayang tuh selalu seru karena kita bisa <strong>jadi diri sendiri tanpa jaim-jaiman</strong>. Mau lagi mode serius atau mode kocak, semuanya selalu pas kalau bareng <em>Despi</em>.</p>
+              </div>
+            </div>
+
+            <!-- FOTO BERDUA 4 -->
+            <div class="couple-memory-card">
+              <img src="foto/IMG_2867.jpg" alt="Kita Berdua Outdoor">
+              <div class="memory-narration">
+                <span class="mem-title">🌤️ Langkah Selanjutnya</span>
+                <p>Semoga masih ada <span class="hl-yellow">ribuan foto lain</span> yang bakal kita ambil bareng di tempat-tempat baru ke depannya. <strong>Tetap di samping Jaki terus ya, sayang.</strong></p>
+              </div>
+            </div>
+
+            <button class="btn-next" onclick="goToPage(6)">
+              Buka Kejutan Video Terakhir 🎬
+            </button>
+          </div>
+        </div>
+
+        <!-- HALAMAN 6: LINK GOOGLE DRIVE VIDEO SPESIAL -->
+        <div id="page-6" class="story-page">
+          <div class="paper-sheet">
+            <div class="washi-tape" style="background: rgba(254, 240, 138, 0.9);"></div>
+            <span class="page-tag">Lembar Terakhir • Kejutan Video</span>
+            <h2 class="page-title-serif">Kejutan Kecil Buat Sayang 🎥💙</h2>
+
+            <p class="story-text">
+              Ada dua video spesial yang sudah <strong>Jaki</strong> siapin khusus buat hari ulang tahun sayang hari ini. Karena durasi dan kualitasnya Jaki simpan utuh biar jernih, <span class="hl-blue">sayang tinggal klik tombol di bawah ini</span> untuk tonton langsung di Google Drive ya!
+            </p>
+
+            <div class="drive-gift-card">
+              <div class="drive-icon-badge">🎞️💙</div>
+              <div class="drive-gift-title">Folder Video Spesial — Untuk Despi</div>
+              <p class="drive-gift-desc">
+                Di dalam folder ini ada <strong>2 video kenangan kita</strong>. Tonton dari awal sampai habis ya, sayang!
+              </p>
+
+              <a href="https://drive.google.com/drive/folders/1_FiUzgR1aacJF8mXxTTNOTA_vMUmNDfu?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-drive" onclick="pauseMusicForDrive()">
+                ▶ Buka & Tonton Video di Google Drive
+              </a>
+
+              <a href="https://drive.google.com/drive/folders/1_FiUzgR1aacJF8mXxTTNOTA_vMUmNDfu?usp=sharing" target="_blank" rel="noopener noreferrer" class="drive-raw-link" onclick="pauseMusicForDrive()">
+                https://drive.google.com/drive/folders/1_FiUzgR1aacJF8mXxTTNOTA_vMUmNDfu?usp=sharing
+              </a>
+            </div>
+
+            <p class="font-script" style="font-size: 2.35rem; text-align: center; color: var(--blue-deep); margin-top: 22px; line-height: 1.2;">
+              Terima kasih sudah jadi rumah yang paling nyaman buat Jaki. Jaki sayang Despi, selalu. 💙✨
+            </p>
+          </div>
+        </div>
+
+      </div>
+    `;
+
+    let isUnlocked = false;
+    const bgMusic = document.getElementById("bg-music");
+    const musicBtn = document.getElementById("music-btn");
+    let isPlaying = false;
+
+    bgMusic.addEventListener("ended", function() {
+      bgMusic.currentTime = 0;
+      bgMusic.play();
+    });
+
+    function unlockWebsite() {
+      if (isUnlocked) return;
+      isUnlocked = true;
+
+      const lockScreen = document.getElementById("lock-screen");
+      const mainApp = document.getElementById("main-app");
+
+      lockScreen.style.opacity = "0";
+      lockScreen.style.transform = "scale(0.95)";
+
+      setTimeout(() => {
+        lockScreen.style.display = "none";
+        mainApp.innerHTML = JOURNAL_CONTENT;
+        mainApp.style.display = "block";
+        document.title = "Untuk Despi 💙";
+        launchConfetti();
+      }, 700);
+    }
+
+    function startJournal() {
+      bgMusic.play().then(() => {
+        isPlaying = true;
+        musicBtn.style.display = "inline-flex";
+        musicBtn.textContent = "🎵 Musik: ON";
+      }).catch(() => {
+        musicBtn.style.display = "inline-flex";
+        musicBtn.textContent = "🔇 Putar Musik";
+      });
+
+      goToPage(1);
+    }
+
+    function goToPage(pageNumber) {
+      const allPages = document.querySelectorAll(".story-page");
+      allPages.forEach(page => {
+        page.classList.remove("visible");
+        setTimeout(() => {
+          page.classList.remove("active");
+        }, 400);
+      });
+
+      setTimeout(() => {
+        const target = document.getElementById("page-" + pageNumber);
+        target.classList.add("active");
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        
+        requestAnimationFrame(() => {
+          requestAnimationFrame(() => {
+            target.classList.add("visible");
+          });
+        });
+
+        if (pageNumber === 6) {
+          launchConfetti();
+        }
+      }, 420);
+    }
+
+    function toggleMusic() {
+      if (isPlaying) {
+        bgMusic.pause();
+        isPlaying = false;
+        musicBtn.textContent = "🔇 Musik: OFF";
+      } else {
+        bgMusic.play();
+        isPlaying = true;
+        musicBtn.textContent = "🎵 Musik: ON";
+      }
+    }
+
+    function pauseMusicForDrive() {
+      if (isPlaying) {
+        bgMusic.pause();
+        isPlaying = false;
+        musicBtn.textContent = "🔇 Musik: OFF";
+      }
+    }
+
+    function launchConfetti() {
+      if (typeof confetti === "function") {
+        confetti({
+          particleCount: 70,
+          spread: 70,
+          origin: { y: 0.6 },
+          colors: ['#38bdf8', '#bae6fd', '#fef08a', '#fbcfe8']
+        });
+      }
+    }
+
+    function updateCountdown() {
+      const now = Date.now();
+      const diff = TARGET_TIME - now;
+
+      if (diff <= 0) {
+        clearInterval(timer);
+        unlockWebsite();
+        return;
+      }
+
+      const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+      document.getElementById("cd-days").textContent = String(days).padStart(2, "0");
+      document.getElementById("cd-hours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cd-minutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("cd-seconds").textContent = String(seconds).padStart(2, "0");
+    }
+
+    updateCountdown();
+    const timer = setInterval(updateCountdown, 1000);
+  </script>
+</body>
+</html>
